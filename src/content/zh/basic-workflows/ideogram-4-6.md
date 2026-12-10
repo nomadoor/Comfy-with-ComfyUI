@@ -114,7 +114,7 @@ Ideogram 4.6 的特点在于它的保持能力：编辑之外的部分既不会�
 
 编辑完再编辑，然后接着编辑…
 
-与其一次大改，不如小步反复修改，劣化更少，最重要的是失败也更少，挺好的。
+与其一次大改，不如小步反复修改，能稳稳当当、毫无压力地编辑，最重要的是失败也更少，挺好的。
 
 {% outputs %}
 ![巧克力香蕉](/media/basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_output1.png){media=image} ![浴衣](/media/basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_output2.png){media=image} ![傍晚](/media/basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_output3.png){media=image}
@@ -153,7 +153,9 @@ Ideogram 4.6 的特点在于它的保持能力：编辑之外的部分既不会�
 > 旁路之后，恢复原尺寸的处理也会一起消失，输出会保持在调整为 32 倍数的尺寸。\
 > 想恢复原尺寸时，请使用 `Resize Image/Mask` 的 `match size`。
 
-### 使用参考图的编辑
+---
+
+## 使用参考图的编辑
 
 这里做的是把第 1 张图中的人物换成第 2 张图中的人物。
 

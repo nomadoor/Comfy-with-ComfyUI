@@ -114,7 +114,7 @@ Ideogram 4.6 の特徴は、編集したところ以外は変化も劣化もし�
 
 編集したものをまた編集して、さらに編集して…
 
-一度に大きく直すより、小さく繰り返して直していったほうが劣化も少ないですし、なにより失敗が少なくなって良いですね。
+一度に大きく直すより、小さく繰り返して直していったほうが、確実にストレスなく編集できますし、なにより失敗が少なくなって良いですね。
 
 {% outputs %}
 ![チョコバナナ](/media/basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_output1.png){media=image} ![浴衣](/media/basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_output2.png){media=image} ![夕方](/media/basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_output3.png){media=image}
@@ -122,7 +122,7 @@ Ideogram 4.6 の特徴は、編集したところ以外は変化も劣化もし�
 
 ### Snapback の仕組みと弱点
 
-編集したところ以外は変えない。それが **Snapback** ですが、仕組みは意外なほど単純です。
+編集したところ以外は変えない。それが **Snapback** ですが、仕組みはことのほか単純です。
 
 ![](/media/basic-workflows/ideogram-4-6/ideogram_4_6_snapback_diagram.png){media=image}
 
@@ -153,7 +153,9 @@ Ideogram 4.6 の特徴は、編集したところ以外は変化も劣化もし�
 > バイパスすると、元の大きさに戻す処理も一緒になくなり、32 の倍数に合わせたサイズのまま出力されます。\
 > 元の大きさに戻したいときは、`Resize Image/Mask` の `match size` を使ってください。
 
-### 参照画像を使う編集
+---
+
+## 参照画像を使う編集
 
 1 枚目の画像の人物を、2 枚目の人物と入れ替える編集をしています。
 

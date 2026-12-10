@@ -114,7 +114,7 @@ What sets Ideogram 4.6 apart is how well it holds on to everything outside the e
 
 Edit the result, edit that, and edit it again…
 
-Fixing things in small, repeated steps degrades the image less than one big change, and above all you fail less often, which is great.
+Fixing things in small, repeated steps instead of one big change lets you edit reliably and stress-free, and above all you fail less often, which is great.
 
 {% outputs %}
 ![Chocolate bananas](/media/basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_output1.png){media=image} ![Yukata](/media/basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_output2.png){media=image} ![Dusk](/media/basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_output3.png){media=image}
@@ -153,7 +153,9 @@ If your edited image looks unchanged, Snapback may be the reason. Try bypassing 
 > When you bypass it, the step that restores the original size goes away too, and the output stays at the size rounded to multiples of 32.\
 > To get the original size back, use `match size` in `Resize Image/Mask`.
 
-### Editing with a Reference Image
+---
+
+## Editing with a Reference Image
 
 This edit swaps the person in the first image for the person in the second.
 
