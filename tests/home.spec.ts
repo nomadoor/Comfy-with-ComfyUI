@@ -22,7 +22,7 @@ test.describe("Language home", () => {
     await expect(cards).toHaveCount(6);
     await expect(cards.nth(0)).toHaveAttribute("href", "/ja/basic-workflows/krea-2/");
     await expect(cards.nth(1)).toHaveAttribute("href", "/ja/basic-workflows/moss-image/");
-    await expect(cards.nth(2)).toHaveAttribute("href", "/ja/basic-workflows/flux-3-image-klein/");
+    await expect(cards.nth(2)).toHaveAttribute("href", "/ja/basic-workflows/ideogram-4-6/");
     await expect(cards.nth(3)).toHaveAttribute("href", "/ja/basic-workflows/qwen-image-2-1/");
     await expect(cards.nth(4)).toHaveAttribute("href", "/ja/basic-workflows/minimax-h3/");
     await expect(cards.nth(5)).toHaveAttribute("href", "/ja/basic-workflows/pika-h3-flex/");
