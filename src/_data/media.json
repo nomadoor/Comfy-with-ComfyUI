@@ -2187,6 +2187,142 @@
     "bytes": 115014,
     "source": "3f7652ce21031e34"
   },
+  "basic-workflows/ideogram-4-6/ideogram_4_6_hero.png": {
+    "key": "images/1bb03ffc54513141.webp",
+    "width": 1920,
+    "height": 1088,
+    "type": "image/webp",
+    "bytes": 277546,
+    "source": "05c5179bd748d716"
+  },
+  "basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_input.png": {
+    "key": "images/f908be4c7a996bc4.webp",
+    "width": 1184,
+    "height": 1776,
+    "type": "image/webp",
+    "bytes": 287372,
+    "source": "7cb81dc65855ca24"
+  },
+  "basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_output1.png": {
+    "key": "images/193eeec5a087c92c.webp",
+    "width": 1184,
+    "height": 1776,
+    "type": "image/webp",
+    "bytes": 289478,
+    "source": "500d69390c097986"
+  },
+  "basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_output2.png": {
+    "key": "images/42ac7215ddb30b7f.webp",
+    "width": 1184,
+    "height": 1776,
+    "type": "image/webp",
+    "bytes": 329220,
+    "source": "de1eabf92bd768ed"
+  },
+  "basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_output3.png": {
+    "key": "images/eb9ff8c69abd530c.webp",
+    "width": 1184,
+    "height": 1776,
+    "type": "image/webp",
+    "bytes": 330370,
+    "source": "c980433a5f9aad67"
+  },
+  "basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_ref_input1.png": {
+    "key": "images/c04a9d6e3ea2a062.webp",
+    "width": 1776,
+    "height": 1184,
+    "type": "image/webp",
+    "bytes": 327714,
+    "source": "aa0e616c6152cf96"
+  },
+  "basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_ref_input2.png": {
+    "key": "images/4b94d6b62caa2a87.webp",
+    "width": 1184,
+    "height": 1776,
+    "type": "image/webp",
+    "bytes": 170328,
+    "source": "4429ceb6caf08022"
+  },
+  "basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_ref_output.png": {
+    "key": "images/5fc2a9d0ba514f22.webp",
+    "width": 1776,
+    "height": 1184,
+    "type": "image/webp",
+    "bytes": 325274,
+    "source": "ed75495ece7ec6ea"
+  },
+  "basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_ref.png": {
+    "key": "images/4ea875869da31c1b.webp",
+    "width": 3907,
+    "height": 1546,
+    "type": "image/webp",
+    "bytes": 311428,
+    "source": "573d8c28bab98dbd"
+  },
+  "basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_w_snapback_output.png": {
+    "key": "images/10565107f4d77176.webp",
+    "width": 1024,
+    "height": 1024,
+    "type": "image/webp",
+    "bytes": 191520,
+    "source": "7eacaedd240ceadf"
+  },
+  "basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_wo_snapback_input.png": {
+    "key": "images/a9bdbb035a7e9519.webp",
+    "width": 1024,
+    "height": 1024,
+    "type": "image/webp",
+    "bytes": 239580,
+    "source": "c6d23aae4941b00b"
+  },
+  "basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_wo_snapback_output.png": {
+    "key": "images/a536c83d5b2e9630.webp",
+    "width": 1024,
+    "height": 1024,
+    "type": "image/webp",
+    "bytes": 125434,
+    "source": "1ae0eedf170d7ba6"
+  },
+  "basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_wo_snapback.png": {
+    "key": "images/6552035dce62e1d5.webp",
+    "width": 3576,
+    "height": 1302,
+    "type": "image/webp",
+    "bytes": 202044,
+    "source": "7ea9c74ad67e82dd"
+  },
+  "basic-workflows/ideogram-4-6/ideogram_4_6_image_edit.png": {
+    "key": "images/ba662ecc6712a123.webp",
+    "width": 3466,
+    "height": 1302,
+    "type": "image/webp",
+    "bytes": 233560,
+    "source": "b2cd8a28b54bd861"
+  },
+  "basic-workflows/ideogram-4-6/ideogram_4_6_snapback_diagram.png": {
+    "key": "images/cb4f60a3fcf5c884.webp",
+    "width": 2800,
+    "height": 1792,
+    "type": "image/webp",
+    "bytes": 328286,
+    "source": "2d62d9464621d522"
+  },
+  "basic-workflows/ideogram-4-6/ideogram_4_6_text2image_output.png": {
+    "key": "images/1d9386a738b003e4.webp",
+    "width": 1248,
+    "height": 1664,
+    "type": "image/webp",
+    "bytes": 390954,
+    "source": "41e072fa917d7a5a"
+  },
+  "basic-workflows/ideogram-4-6/ideogram_4_6_text2image.png": {
+    "key": "images/d2c997d96535450c.webp",
+    "width": 2860,
+    "height": 1140,
+    "type": "image/webp",
+    "bytes": 175050,
+    "source": "61176dad988d3120"
+  },
   "basic-workflows/ideogram-4/legacy_gyazo_26ef78ed5bf868ab5ca9a62b643640ff.png": {
     "key": "images/89b84b0a4145ee75.webp",
     "width": 781,

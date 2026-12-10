@@ -1,0 +1,782 @@
+{
+  "id": "7d12c16e-a665-4f2c-9b79-3b9e0ee4539b",
+  "revision": 0,
+  "last_node_id": 90,
+  "last_link_id": 193,
+  "nodes": [
+    {
+      "id": 8,
+      "type": "VAEDecode",
+      "pos": [
+        1542.9188048121769,
+        279.6179996884507
+      ],
+      "size": [
+        180.57770563210806,
+        46
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "VAEDecode",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.33"
+      },
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 178
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 76
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            101
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "type": "UNETLoader",
+      "pos": [
+        545.9143602615565,
+        44.26968414916068
+      ],
+      "size": [
+        305.3782043457031,
+        82
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "UNETLoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.33",
+        "models": [
+          {
+            "name": "ideogram_4.6_int8_convrot.safetensors",
+            "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/main/diffusion_models/ideogram_4.6_int8_convrot.safetensors",
+            "directory": "diffusion_models"
+          }
+        ]
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            182
+          ]
+        }
+      ],
+      "widgets_values": [
+        "ideogram_4.6_int8_convrot.safetensors",
+        "default"
+      ],
+      "widgets_values_named": {
+        "unet_name": "ideogram_4.6_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      },
+      "color": "#323",
+      "bgcolor": "#535"
+    },
+    {
+      "id": 38,
+      "type": "CLIPLoader",
+      "pos": [
+        98.34702429718257,
+        219.94384191880562
+      ],
+      "size": [
+        301.3524169921875,
+        106
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "CLIPLoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.33",
+        "models": [
+          {
+            "name": "qwen3vl_8b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Qwen3-VL/resolve/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors",
+            "directory": "text_encoders"
+          }
+        ]
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 0,
+          "links": [
+            74
+          ]
+        }
+      ],
+      "widgets_values": [
+        "qwen3vl_8b_int8_convrot.safetensors",
+        "ideogram4",
+        "default"
+      ],
+      "widgets_values_named": {
+        "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+        "type": "ideogram4",
+        "device": "default"
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 62,
+      "type": "EmptyLatentImage",
+      "pos": [
+        907.6960775625685,
+        686.4520518165232
+      ],
+      "size": [
+        274.7672706150911,
+        106
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "EmptyLatentImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.26.0"
+      },
+      "inputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 149
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 150
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            167
+          ]
+        }
+      ],
+      "widgets_values": [
+        512,
+        512,
+        1
+      ],
+      "widgets_values_named": {
+        "width": 512,
+        "height": 512,
+        "batch_size": 1
+      }
+    },
+    {
+      "id": 60,
+      "type": "ResolutionSelector",
+      "pos": [
+        581.2925646072596,
+        708.4520518165232
+      ],
+      "size": [
+        270,
+        150
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "ResolutionSelector",
+        "cnr_id": "comfy-core",
+        "ver": "0.25.0"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "links": [
+            149,
+            180
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": [
+            150,
+            181
+          ]
+        }
+      ],
+      "widgets_values": [
+        "3:4 (Portrait Standard)",
+        2,
+        32
+      ],
+      "widgets_values_named": {
+        "aspect_ratio": "3:4 (Portrait Standard)",
+        "megapixels": 2,
+        "multiple": 32
+      }
+    },
+    {
+      "id": 6,
+      "type": "CLIPTextEncode",
+      "pos": [
+        453.3602009014728,
+        219.94384191880562
+      ],
+      "size": [
+        397.93236370578677,
+        194.04382890434812
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.33"
+      },
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 74
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            169
+          ]
+        }
+      ],
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "widgets_values": [
+        "A candid night snapshot in portrait orientation, taken with a cheap compact camera and its tiny built-in flash, the frame tilted about twenty degrees clockwise as if shot one-handed. A young Black man with long, tight box braids pulled back and falling past his shoulders crouches low on the edge of the curb in a deep street squat, knees wide, forearms resting on his knees and both hands hanging loose between his legs, fingers relaxed, silver rings catching the light. He looks straight into the camera, chin tipped down, eyes up from under his brow, with a slow, cocky half smile.\n\nThe flash hits him dead on from just above the lens: flat, harsh frontal light with no shape to it, shiny hot spots on his forehead, nose and cheekbones, eyes catching a small hard catchlight in the center, and a sharp black flash shadow hugging the curb right behind him. The light drops off fast, so he is bright and the street a few metres behind him is much darker. He wears an oversized color-blocked jacket in high-gloss patent vinyl, bright tangerine orange with pale sky-blue sleeves, collar popped; the flash bounces off the vinyl in big blown white glare spots. Black tee, wide black trousers, chunky silver rings, a thin silver chain that flares white in the flash.\n\nBehind him is a Tokyo street at night, caught in the same slow exposure: car headlights and taillights stretch into long, wobbly ribbons of white, red and amber that sweep diagonally across the frame behind his head, and the neon signs smear into shaky streaks of magenta, cyan and warm yellow from the camera moving during the exposure, with faint ghost trails around the edges of his body.\n\nWide-angle compact-camera lens, one-second exposure with front-curtain flash, slightly cool flash white balance against the warm city glow, crushed blacks, heavy grain, mild vignetting in the corners."
+      ],
+      "widgets_values_named": {
+        "text": "A candid night snapshot in portrait orientation, taken with a cheap compact camera and its tiny built-in flash, the frame tilted about twenty degrees clockwise as if shot one-handed. A young Black man with long, tight box braids pulled back and falling past his shoulders crouches low on the edge of the curb in a deep street squat, knees wide, forearms resting on his knees and both hands hanging loose between his legs, fingers relaxed, silver rings catching the light. He looks straight into the camera, chin tipped down, eyes up from under his brow, with a slow, cocky half smile.\n\nThe flash hits him dead on from just above the lens: flat, harsh frontal light with no shape to it, shiny hot spots on his forehead, nose and cheekbones, eyes catching a small hard catchlight in the center, and a sharp black flash shadow hugging the curb right behind him. The light drops off fast, so he is bright and the street a few metres behind him is much darker. He wears an oversized color-blocked jacket in high-gloss patent vinyl, bright tangerine orange with pale sky-blue sleeves, collar popped; the flash bounces off the vinyl in big blown white glare spots. Black tee, wide black trousers, chunky silver rings, a thin silver chain that flares white in the flash.\n\nBehind him is a Tokyo street at night, caught in the same slow exposure: car headlights and taillights stretch into long, wobbly ribbons of white, red and amber that sweep diagonally across the frame behind his head, and the neon signs smear into shaky streaks of magenta, cyan and warm yellow from the camera moving during the exposure, with faint ghost trails around the edges of his body.\n\nWide-angle compact-camera lens, one-second exposure with front-curtain flash, slightly cool flash white balance against the warm city glow, crushed blacks, heavy grain, mild vignetting in the corners."
+      }
+    },
+    {
+      "id": 56,
+      "type": "SaveImage",
+      "pos": [
+        1777.1572700563877,
+        279.61799968845077
+      ],
+      "size": [
+        421.58314311044455,
+        674.573510348422
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.75"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 101
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "ComfyUI"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "ComfyUI"
+      }
+    },
+    {
+      "id": 55,
+      "type": "MarkdownNote",
+      "pos": [
+        -460.83358983771546,
+        44.26968414916066
+      ],
+      "size": [
+        493.2376218007084,
+        514.5135422017229
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "properties": {},
+      "inputs": [],
+      "outputs": [],
+      "widgets_values": [
+        "## models\n\n> 🔒 The files from [ideogram-ai/Ideogram-4.6-dev-Comfy](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy) are gated. Log in to Hugging Face and accept the license on that page before downloading.\n\n- diffusion_models\n  - 🔒 [ideogram_4.6_int8_convrot.safetensors](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/blob/main/diffusion_models/ideogram_4.6_int8_convrot.safetensors) (9.59 GB)\n- text_encoders\n  - [qwen3vl_8b_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen3-VL/blob/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors) (9.35 GB)\n- vae\n  - [flux2-vae.safetensors](https://huggingface.co/Comfy-Org/flux2-dev/blob/main/split_files/vae/flux2-vae.safetensors) (336 MB)\n\n```text\n📂ComfyUI/\n└── 📂models/\n    ├── 📂diffusion_models/\n    │   └── ideogram_4.6_int8_convrot.safetensors\n    ├── 📂text_encoders/\n    │   └── qwen3vl_8b_int8_convrot.safetensors\n    └── 📂vae/\n        └── flux2-vae.safetensors\n```\n\n## guide\n\n- [日本語](https://comfyui.nomadoor.net/ja/basic-workflows/ideogram-4-6/)\n- [English](https://comfyui.nomadoor.net/en/basic-workflows/ideogram-4-6/)\n- [中文](https://comfyui.nomadoor.net/zh/basic-workflows/ideogram-4-6/)"
+      ],
+      "widgets_values_named": {
+        "text": "## models\n\n> 🔒 The files from [ideogram-ai/Ideogram-4.6-dev-Comfy](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy) are gated. Log in to Hugging Face and accept the license on that page before downloading.\n\n- diffusion_models\n  - 🔒 [ideogram_4.6_int8_convrot.safetensors](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/blob/main/diffusion_models/ideogram_4.6_int8_convrot.safetensors) (9.59 GB)\n- text_encoders\n  - [qwen3vl_8b_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen3-VL/blob/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors) (9.35 GB)\n- vae\n  - [flux2-vae.safetensors](https://huggingface.co/Comfy-Org/flux2-dev/blob/main/split_files/vae/flux2-vae.safetensors) (336 MB)\n\n```text\n📂ComfyUI/\n└── 📂models/\n    ├── 📂diffusion_models/\n    │   └── ideogram_4.6_int8_convrot.safetensors\n    ├── 📂text_encoders/\n    │   └── qwen3vl_8b_int8_convrot.safetensors\n    └── 📂vae/\n        └── flux2-vae.safetensors\n```\n\n## guide\n\n- [日本語](https://comfyui.nomadoor.net/ja/basic-workflows/ideogram-4-6/)\n- [English](https://comfyui.nomadoor.net/en/basic-workflows/ideogram-4-6/)\n- [中文](https://comfyui.nomadoor.net/zh/basic-workflows/ideogram-4-6/)"
+      },
+      "color": "#323",
+      "bgcolor": "#535"
+    },
+    {
+      "id": 39,
+      "type": "VAELoader",
+      "pos": [
+        1236.124107789762,
+        156.26968414916072
+      ],
+      "size": [
+        253.133937410312,
+        58
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "VAELoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.33",
+        "models": [
+          {
+            "name": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/main/split_files/vae/flux2-vae.safetensors",
+            "directory": "vae"
+          }
+        ]
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "slot_index": 0,
+          "links": [
+            76
+          ]
+        }
+      ],
+      "widgets_values": [
+        "flux2-vae.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "flux2-vae.safetensors"
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 75,
+      "type": "SamplerCustomAdvanced",
+      "pos": [
+        1236.124107789762,
+        279.6179996884507
+      ],
+      "size": [
+        253.133937410312,
+        106
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "SamplerCustomAdvanced",
+        "cnr_id": "comfy-core"
+      },
+      "inputs": [
+        {
+          "name": "noise",
+          "type": "NOISE",
+          "link": 162
+        },
+        {
+          "name": "guider",
+          "type": "GUIDER",
+          "link": 164
+        },
+        {
+          "name": "sampler",
+          "type": "SAMPLER",
+          "link": 165
+        },
+        {
+          "name": "sigmas",
+          "type": "SIGMAS",
+          "link": 179
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 167
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "LATENT",
+          "links": [
+            178
+          ]
+        },
+        {
+          "name": "denoised_output",
+          "type": "LATENT",
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "type": "RandomNoise",
+      "pos": [
+        904.9533242193622,
+        44.26968414916068
+      ],
+      "size": [
+        274.7672706150911,
+        82
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "RandomNoise",
+        "cnr_id": "comfy-core"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "NOISE",
+          "type": "NOISE",
+          "links": [
+            162
+          ]
+        }
+      ],
+      "widgets_values": [
+        1234,
+        "fixed"
+      ],
+      "widgets_values_named": {
+        "noise_seed": 1234,
+        "control_after_generate": "fixed"
+      }
+    },
+    {
+      "id": 78,
+      "type": "BasicGuider",
+      "pos": [
+        904.9533242193622,
+        199.9438419188056
+      ],
+      "size": [
+        274.7672706150911,
+        46
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "BasicGuider",
+        "cnr_id": "comfy-core"
+      },
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 182
+        },
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 169
+        }
+      ],
+      "outputs": [
+        {
+          "name": "GUIDER",
+          "type": "GUIDER",
+          "links": [
+            164
+          ]
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "type": "KSamplerSelect",
+      "pos": [
+        904.9533242193622,
+        319.6179996884507
+      ],
+      "size": [
+        274.7672706150911,
+        58
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "KSamplerSelect",
+        "cnr_id": "comfy-core"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "SAMPLER",
+          "type": "SAMPLER",
+          "links": [
+            165
+          ]
+        }
+      ],
+      "widgets_values": [
+        "euler"
+      ],
+      "widgets_values_named": {
+        "sampler_name": "euler"
+      }
+    },
+    {
+      "id": 83,
+      "type": "Ideogram4Scheduler",
+      "pos": [
+        907.6960775625685,
+        437.6497714348519
+      ],
+      "size": [
+        274.7672706150911,
+        178
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "Ideogram4Scheduler",
+        "cnr_id": "comfy-core"
+      },
+      "inputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 180
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 181
+        }
+      ],
+      "outputs": [
+        {
+          "name": "SIGMAS",
+          "type": "SIGMAS",
+          "links": [
+            179
+          ]
+        }
+      ],
+      "widgets_values": [
+        12,
+        1024,
+        1024,
+        1.25,
+        2.25,
+        0.25
+      ],
+      "widgets_values_named": {
+        "steps": 12,
+        "width": 1024,
+        "height": 1024,
+        "mu": 1.25,
+        "std": 2.25,
+        "alpha": 0.25
+      }
+    }
+  ],
+  "links": [
+    [
+      76,
+      39,
+      0,
+      8,
+      1,
+      "VAE"
+    ],
+    [
+      101,
+      8,
+      0,
+      56,
+      0,
+      "IMAGE"
+    ],
+    [
+      149,
+      60,
+      0,
+      62,
+      0,
+      "INT"
+    ],
+    [
+      150,
+      60,
+      1,
+      62,
+      1,
+      "INT"
+    ],
+    [
+      162,
+      76,
+      0,
+      75,
+      0,
+      "NOISE"
+    ],
+    [
+      164,
+      78,
+      0,
+      75,
+      1,
+      "GUIDER"
+    ],
+    [
+      165,
+      79,
+      0,
+      75,
+      2,
+      "SAMPLER"
+    ],
+    [
+      167,
+      62,
+      0,
+      75,
+      4,
+      "LATENT"
+    ],
+    [
+      169,
+      6,
+      0,
+      78,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      178,
+      75,
+      0,
+      8,
+      0,
+      "LATENT"
+    ],
+    [
+      179,
+      83,
+      0,
+      75,
+      3,
+      "SIGMAS"
+    ],
+    [
+      182,
+      37,
+      0,
+      78,
+      0,
+      "MODEL"
+    ],
+    [
+      74,
+      38,
+      0,
+      6,
+      0,
+      "CLIP"
+    ],
+    [
+      180,
+      60,
+      0,
+      83,
+      0,
+      "INT"
+    ],
+    [
+      181,
+      60,
+      1,
+      83,
+      1,
+      "INT"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.7627768444385596,
+      "offset": [
+        202.92609939654557,
+        413.0551778256054
+      ]
+    },
+    "frontendVersion": "1.61.13",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}
