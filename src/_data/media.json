@@ -2252,12 +2252,12 @@
     "source": "ed75495ece7ec6ea"
   },
   "basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_ref.png": {
-    "key": "images/4ea875869da31c1b.webp",
-    "width": 3907,
+    "key": "images/ffd06aa3718d2175.webp",
+    "width": 4198,
     "height": 1546,
     "type": "image/webp",
-    "bytes": 311428,
-    "source": "573d8c28bab98dbd"
+    "bytes": 320476,
+    "source": "d96a8ba481914118"
   },
   "basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_w_snapback_output.png": {
     "key": "images/10565107f4d77176.webp",
@@ -2284,20 +2284,20 @@
     "source": "1ae0eedf170d7ba6"
   },
   "basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_wo_snapback.png": {
-    "key": "images/6552035dce62e1d5.webp",
-    "width": 3576,
+    "key": "images/21c8ec5fb1e4141c.webp",
+    "width": 3863,
     "height": 1302,
     "type": "image/webp",
-    "bytes": 202044,
-    "source": "7ea9c74ad67e82dd"
+    "bytes": 212666,
+    "source": "0ac9e22a56a24193"
   },
   "basic-workflows/ideogram-4-6/ideogram_4_6_image_edit.png": {
-    "key": "images/ba662ecc6712a123.webp",
-    "width": 3466,
+    "key": "images/943a0f4032479dba.webp",
+    "width": 3755,
     "height": 1302,
     "type": "image/webp",
-    "bytes": 233560,
-    "source": "b2cd8a28b54bd861"
+    "bytes": 251422,
+    "source": "d571014fc56b215a"
   },
   "basic-workflows/ideogram-4-6/ideogram_4_6_snapback_diagram.png": {
     "key": "images/cb4f60a3fcf5c884.webp",

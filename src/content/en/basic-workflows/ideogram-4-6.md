@@ -149,10 +149,6 @@ If your edited image looks unchanged, Snapback may be the reason. Try bypassing 
 
 [](/workflows/basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_wo_snapback.json)
 
-> [!NOTE]
-> When you bypass it, the step that restores the original size goes away too, and the output stays at the size rounded to multiples of 32.\
-> To get the original size back, use `match size` in `Resize Image/Mask`.
-
 ---
 
 ## Editing with a Reference Image
@@ -191,11 +187,11 @@ On the other hand, it's excellent at fine-grained edits. Let's learn to use it w
 
 These notes are for an AI that reads this page and writes prompts for Ideogram 4.6. They sum up what I found by trying it.
 
+- Write the prompt in English
 - Natural language or JSON, either is fine
-- For edits, describe the finished state, not the operation
-  - For deblurring, don't write "make it sharp"; write that it looks reshot with the focus set, with the eyes, eyelashes, hair and the pattern on the clothes all crisp
+- Be specific about what to change and how
+  - For deblurring, for example, "make it sharp" alone is not enough; write that it looks reshot with the focus set, with the eyes, eyelashes, hair and the pattern on the clothes all crisp
 - Change one thing per edit, and feed the output into the next edit
-- For anything brought in from a reference image, describe its look in words: hair, eyes, clothes, and so on. Describe the pose from the first image too, down to where the hands are
+- With reference images, don't just point to an image ("the man from image 2"); describe the look in words too: hair, eyes, clothes, and so on. Describe the pose from the first image too, down to where the hands are
   - Mistakes in the prompt get drawn as written, even with a reference image
-- Edits that change the whole frame only slightly (such as deblurring) get put back by Snapback. Turn Snapback off for those edits
-- Edits that redraw the space in a big way, like changing the camera angle or turning the image into an equirectangular panorama, barely work
+- When the output ignores the prompt or its shapes break down, Snapback may be the cause. Make one with Snapback and one without, and keep the better one

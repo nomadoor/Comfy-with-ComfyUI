@@ -1,14 +1,14 @@
 {
   "id": "d2808f48-5789-4bd7-a82d-4bc0cdfddcbb",
   "revision": 0,
-  "last_node_id": 95,
-  "last_link_id": 206,
+  "last_node_id": 96,
+  "last_link_id": 209,
   "nodes": [
     {
       "id": 8,
       "type": "VAEDecode",
       "pos": [
-        1537.6098532277133,
+        1534.0975955714275,
         279.6179996884507
       ],
       "size": [
@@ -249,7 +249,7 @@
       "id": 56,
       "type": "SaveImage",
       "pos": [
-        2085.2421335566305,
+        2372.8543276902046,
         279.6179996884507
       ],
       "size": [
@@ -257,7 +257,7 @@
         605.0422774433622
       ],
       "flags": {},
-      "order": 17,
+      "order": 18,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -267,7 +267,7 @@
         {
           "name": "images",
           "type": "IMAGE",
-          "link": 206
+          "link": 209
         }
       ],
       "outputs": [
@@ -698,7 +698,8 @@
           "type": "IMAGE",
           "links": [
             197,
-            204
+            204,
+            207
           ]
         },
         {
@@ -815,7 +816,7 @@
       "id": 95,
       "type": "Ideogram46Snapback",
       "pos": [
-        1766.7148462082262,
+        1759.6903308956546,
         279.6179996884507
       ],
       "size": [
@@ -852,7 +853,7 @@
           "name": "IMAGE",
           "type": "IMAGE",
           "links": [
-            206
+            208
           ]
         }
       ],
@@ -870,6 +871,56 @@
       },
       "color": "#232",
       "bgcolor": "#353"
+    },
+    {
+      "id": 96,
+      "type": "ResizeImageMaskNode",
+      "pos": [
+        2074.7053605877736,
+        279.6179996884507
+      ],
+      "size": [
+        253.13393741031211,
+        126
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "ResizeImageMaskNode",
+        "cnr_id": "comfy-core"
+      },
+      "inputs": [
+        {
+          "name": "input",
+          "type": "IMAGE,MASK",
+          "link": 208
+        },
+        {
+          "name": "resize_type.match",
+          "type": "IMAGE,MASK",
+          "link": 207
+        }
+      ],
+      "outputs": [
+        {
+          "name": "resized",
+          "type": "IMAGE",
+          "links": [
+            209
+          ]
+        }
+      ],
+      "widgets_values": [
+        "match size",
+        "disabled",
+        "bicubic"
+      ],
+      "widgets_values_named": {
+        "resize_type": "match size",
+        "resize_type.crop": "disabled",
+        "scale_method": "bicubic"
+      }
     }
   ],
   "links": [
@@ -922,14 +973,6 @@
       "LATENT"
     ],
     [
-      74,
-      38,
-      0,
-      6,
-      0,
-      "CLIP"
-    ],
-    [
       179,
       83,
       0,
@@ -960,22 +1003,6 @@
       94,
       0,
       "IMAGE"
-    ],
-    [
-      200,
-      94,
-      0,
-      83,
-      0,
-      "INT"
-    ],
-    [
-      201,
-      94,
-      1,
-      83,
-      1,
-      "INT"
     ],
     [
       202,
@@ -1010,20 +1037,36 @@
       "IMAGE"
     ],
     [
-      206,
-      95,
-      0,
-      56,
-      0,
-      "IMAGE"
-    ],
-    [
       197,
       92,
       0,
       93,
       0,
       "IMAGE"
+    ],
+    [
+      74,
+      38,
+      0,
+      6,
+      0,
+      "CLIP"
+    ],
+    [
+      200,
+      94,
+      0,
+      83,
+      0,
+      "INT"
+    ],
+    [
+      201,
+      94,
+      1,
+      83,
+      1,
+      "INT"
     ],
     [
       194,
@@ -1048,16 +1091,40 @@
       91,
       4,
       "IMAGE"
+    ],
+    [
+      207,
+      92,
+      0,
+      96,
+      1,
+      "IMAGE"
+    ],
+    [
+      208,
+      95,
+      0,
+      96,
+      0,
+      "IMAGE"
+    ],
+    [
+      209,
+      96,
+      0,
+      56,
+      0,
+      "IMAGE"
     ]
   ],
   "groups": [],
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.5730855330116941,
+      "scale": 0.6303940863128639,
       "offset": [
-        613.9545617466971,
-        638.0781078116134
+        1500.3322780801964,
+        637.3588005487907
       ]
     },
     "frontendVersion": "1.61.13",
