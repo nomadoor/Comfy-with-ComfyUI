@@ -149,10 +149,6 @@ If your edited image looks unchanged, Snapback may be the reason. Try bypassing 
 
 [](/workflows/basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_wo_snapback.json)
 
-> [!NOTE]
-> When you bypass it, the step that restores the original size goes away too, and the output stays at the size rounded to multiples of 32.\
-> To get the original size back, use `match size` in `Resize Image/Mask`.
-
 ---
 
 ## Editing with a Reference Image

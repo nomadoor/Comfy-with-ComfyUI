@@ -149,10 +149,6 @@ Ideogram 4.6 的特点在于它的保持能力：编辑之外的部分既不会�
 
 [](/workflows/basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_wo_snapback.json)
 
-> [!NOTE]
-> 旁路之后，恢复原尺寸的处理也会一起消失，输出会保持在调整为 32 倍数的尺寸。\
-> 想恢复原尺寸时，请使用 `Resize Image/Mask` 的 `match size`。
-
 ---
 
 ## 使用参考图的编辑

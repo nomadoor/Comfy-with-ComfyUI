@@ -1,14 +1,14 @@
 {
-  "id": "b62b2c48-0732-425d-bd62-ba5ba3a71cc7",
+  "id": "60f12046-bc7b-4bf7-99ce-d96c0c1f4b3c",
   "revision": 0,
-  "last_node_id": 96,
-  "last_link_id": 207,
+  "last_node_id": 97,
+  "last_link_id": 210,
   "nodes": [
     {
       "id": 8,
       "type": "VAEDecode",
       "pos": [
-        1537.6098532277133,
+        1534.8644535862322,
         279.6179996884507
       ],
       "size": [
@@ -249,7 +249,7 @@
       "id": 56,
       "type": "SaveImage",
       "pos": [
-        2085.2421335566305,
+        2375.921759749424,
         279.6179996884507
       ],
       "size": [
@@ -257,7 +257,7 @@
         712.3058662829043
       ],
       "flags": {},
-      "order": 18,
+      "order": 19,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -267,7 +267,7 @@
         {
           "name": "images",
           "type": "IMAGE",
-          "link": 206
+          "link": 209
         }
       ],
       "outputs": [
@@ -704,7 +704,8 @@
           "type": "IMAGE",
           "links": [
             197,
-            204
+            204,
+            210
           ]
         },
         {
@@ -821,7 +822,7 @@
       "id": 95,
       "type": "Ideogram46Snapback",
       "pos": [
-        1766.7148462082262,
+        1761.224046925264,
         279.6179996884507
       ],
       "size": [
@@ -858,7 +859,7 @@
           "name": "IMAGE",
           "type": "IMAGE",
           "links": [
-            206
+            208
           ]
         }
       ],
@@ -918,6 +919,56 @@
         "image": "ideogram_4_6_image_edit_ref_input2.png",
         "upload": "image"
       }
+    },
+    {
+      "id": 97,
+      "type": "ResizeImageMaskNode",
+      "pos": [
+        2077.0059346321877,
+        279.6179996884507
+      ],
+      "size": [
+        253.13393741031211,
+        126
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "ResizeImageMaskNode",
+        "cnr_id": "comfy-core"
+      },
+      "inputs": [
+        {
+          "name": "input",
+          "type": "IMAGE,MASK",
+          "link": 208
+        },
+        {
+          "name": "resize_type.match",
+          "type": "IMAGE,MASK",
+          "link": 210
+        }
+      ],
+      "outputs": [
+        {
+          "name": "resized",
+          "type": "IMAGE",
+          "links": [
+            209
+          ]
+        }
+      ],
+      "widgets_values": [
+        "match size",
+        "disabled",
+        "bicubic"
+      ],
+      "widgets_values_named": {
+        "resize_type": "match size",
+        "resize_type.crop": "disabled",
+        "scale_method": "bicubic"
+      }
     }
   ],
   "links": [
@@ -970,14 +1021,6 @@
       "LATENT"
     ],
     [
-      74,
-      38,
-      0,
-      6,
-      0,
-      "CLIP"
-    ],
-    [
       179,
       83,
       0,
@@ -1008,22 +1051,6 @@
       94,
       0,
       "IMAGE"
-    ],
-    [
-      200,
-      94,
-      0,
-      83,
-      0,
-      "INT"
-    ],
-    [
-      201,
-      94,
-      1,
-      83,
-      1,
-      "INT"
     ],
     [
       202,
@@ -1058,20 +1085,36 @@
       "IMAGE"
     ],
     [
-      206,
-      95,
-      0,
-      56,
-      0,
-      "IMAGE"
-    ],
-    [
       197,
       92,
       0,
       93,
       0,
       "IMAGE"
+    ],
+    [
+      74,
+      38,
+      0,
+      6,
+      0,
+      "CLIP"
+    ],
+    [
+      200,
+      94,
+      0,
+      83,
+      0,
+      "INT"
+    ],
+    [
+      201,
+      94,
+      1,
+      83,
+      1,
+      "INT"
     ],
     [
       194,
@@ -1104,16 +1147,40 @@
       91,
       5,
       "IMAGE"
+    ],
+    [
+      208,
+      95,
+      0,
+      97,
+      0,
+      "IMAGE"
+    ],
+    [
+      209,
+      97,
+      0,
+      56,
+      0,
+      "IMAGE"
+    ],
+    [
+      210,
+      92,
+      0,
+      97,
+      1,
+      "IMAGE"
     ]
   ],
   "groups": [],
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.5730855330116956,
+      "scale": 0.7627768444385671,
       "offset": [
-        696.1471813170639,
-        555.7677176052313
+        737.3752441311344,
+        303.9073068240559
       ]
     },
     "frontendVersion": "1.61.13",

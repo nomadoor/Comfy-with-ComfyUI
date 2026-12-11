@@ -149,10 +149,6 @@ Ideogram 4.6 の特徴は、編集したところ以外は変化も劣化もし�
 
 [](/workflows/basic-workflows/ideogram-4-6/ideogram_4_6_image_edit_wo_snapback.json)
 
-> [!NOTE]
-> バイパスすると、元の大きさに戻す処理も一緒になくなり、32 の倍数に合わせたサイズのまま出力されます。\
-> 元の大きさに戻したいときは、`Resize Image/Mask` の `match size` を使ってください。
-
 ---
 
 ## 参照画像を使う編集
